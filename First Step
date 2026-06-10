@@ -1,0 +1,33 @@
+1. sudo apt install default-jdk libwebkit2gtk-4.1-0
+2. Instalar VS Code (.deb)
+3. Instalar SDK Manager via AppImage
+4. Abrir SDK Manager → baixar SDK + dispositivos desejados
+5. Instalar extensão "Monkey C" no VS Code
+6. Ctrl+Shift+P → "Monkey C: Verify Installation"
+
+mkdir -p /home/mabreu/PaceApp/source 
+         /home/mabreu/PaceApp/resources/drawables
+         /home/mabreu/PaceApp/resources/layouts 
+         /home/mabreu/PaceApp/resources/strings && echo "ok"
+
+manifest.xml
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="com.garmin.iq" version="3">
+    <iq:application entry="PaceAppApp" id="a3b4c5d6-e7f8-1234-5678-9abcdef01234"
+        launchLabel="Pace Parciais" minSdkVersion="3.4.0" type="watchApp" version="1.0.0">
+        <iq:products>
+            <iq:product id="fr255"/>
+            <iq:product id="fr265"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="com.garmin.connectiq.permission.FIT"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>por</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>
+
+PaceAppApp.mc
+
+ConfigView.mc
